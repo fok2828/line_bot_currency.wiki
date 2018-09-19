@@ -1,1 +1,1 @@
-Welcome to the line_bot_currency wiki!
+使用python framwork : django建立Line Chat Bot
